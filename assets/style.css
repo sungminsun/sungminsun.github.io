@@ -127,3 +127,6 @@ a:focus-visible,button:focus-visible { outline:2px solid var(--accent-text);outl
 
 /* V10: compact desktop presentation; preserve native mobile sizing and browser zoom. */
 @media (min-width: 768px) { body { zoom: 0.9; } }
+
+/* Preserve desktop typography on mobile fixed-width viewports. */
+html { -webkit-text-size-adjust:100%; text-size-adjust:100%; }
